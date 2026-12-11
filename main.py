@@ -1,17 +1,28 @@
-import os
+"""Three-ingredient home recipe entry for make.fun."""
 
-ENTRY = 'Brown butter in a hot pan, fry eggs until the edges turn lacy, spoon it all over warm rice — tastes like a bistro, costs like breakfast.'
+from pathlib import Path
 
-def main():
+RECIPE = (
+    "Brown butter in a hot pan, fry eggs until the edges turn lacy, "
+    "spoon it all over warm rice — tastes like a bistro, costs like breakfast."
+)
+
+
+def output_path() -> Path:
+    preferred = Path("/output")
     try:
-        os.makedirs("/output", exist_ok=True)
-        path = "/output/entry.txt"
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(ENTRY)
+        preferred.mkdir(parents=True, exist_ok=True)
+        return preferred / "entry.txt"
     except OSError:
-        os.makedirs("output", exist_ok=True)
-        with open("output/entry.txt", "w", encoding="utf-8") as f:
-            f.write(ENTRY)
+        fallback = Path("output")
+        fallback.mkdir(parents=True, exist_ok=True)
+        return fallback / "entry.txt"
+
+
+def main() -> None:
+    target = output_path()
+    target.write_text(RECIPE + "\n", encoding="utf-8")
+
 
 if __name__ == "__main__":
     main()

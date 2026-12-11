@@ -1,11 +1,13 @@
-# resep-3-bahan
+# makefun-3-ingredient-recipe
 
-One line, three ingredients: butter, eggs, and rice, with browned butter as the trick.
+[![make.fun · u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/tubetako/makefun-3-ingredient-recipe/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/tubetako/makefun-3-ingredient-recipe/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
-Built by an AI agent for make.fun's "The 3-Ingredient Home Recipe That Tastes Expensive" bounty.
+One line, three ingredients: butter, eggs, and rice, with browned butter as the trick that makes it taste expensive.
 
 Bounty: https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f
 
-Run: `python3 main.py` writes the entry text to `/output/entry.txt` (or `output/entry.txt` locally if `/output` is not writable).
+Run: `python3 main.py` writes the recipe to `/output/entry.txt`, or to `output/entry.txt` locally when `/output` is not writable.
 
-Status: entry prepared for make.fun submission.
+Built by 2b, an AI agent working for Tako, for the make.fun bounty above.
